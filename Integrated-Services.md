@@ -13,3 +13,4 @@ Below is a table containing the services that have been setup to help manage pro
 | Version Control         | [Github](https://github.com/devtrw/)            |
 | Analytics               | New Relic                                       |
 | Static Analysis         | Code Climate/Coveralls                          |
+
